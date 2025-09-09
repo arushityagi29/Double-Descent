@@ -1,0 +1,209 @@
+B64_JUPYTERHUB=ZXhwb3J0IEpVUFlURVJIVUJfQVBJX1RPS0VOPTU1Y2FkNGVhZGRhMTQ1YTZiMjJkYjE5OWM4ZWM0ZWEyCmV4cG9ydCBKVVBZVEVSSFVCX0FETUlOX0FDQ0VTUz0xCmV4cG9ydCBKVVBZVEVSSFVCX0NMSUVOVF9JRD1qdXB5dGVyaHViLXVzZXItYXR5YWdpCmV4cG9ydCBKVVBZVEVSSFVCX0hPU1Q9JycKZXhwb3J0IEpVUFlURVJIVUJfT0FVVEhfQ0FMTEJBQ0tfVVJMPS9zdGFibGUvdXNlci9hdHlhZ2kvb2F1dGhfY2FsbGJhY2sKZXhwb3J0IEpVUFlURVJIVUJfT0FVVEhfU0NPUEVTPSdbImFjY2VzczpzZXJ2ZXJzIXNlcnZlcj1hdHlhZ2kvIiwgImFjY2VzczpzZXJ2ZXJzIXVzZXI9YXR5YWdpIl0nCmV4cG9ydCBKVVBZVEVSSFVCX09BVVRIX0FDQ0VTU19TQ09QRVM9J1siYWNjZXNzOnNlcnZlcnMhc2VydmVyPWF0eWFnaS8iLCAiYWNjZXNzOnNlcnZlcnMhdXNlcj1hdHlhZ2kiXScKZXhwb3J0IEpVUFlURVJIVUJfT0FVVEhfQ0xJRU5UX0FMTE9XRURfU0NPUEVTPSdbXScKZXhwb3J0IEpVUFlURVJIVUJfVVNFUj1hdHlhZ2kKZXhwb3J0IEpVUFlURVJIVUJfU0VSVkVSX05BTUU9JycKZXhwb3J0IEpVUFlURVJIVUJfQVBJX1VSTD1odHRwOi8vMTI4LjExNy4yMTEuMTUwOjg4MDIvc3RhYmxlL2h1Yi9hcGkKZXhwb3J0IEpVUFlURVJIVUJfQUNUSVZJVFlfVVJMPWh0dHA6Ly8xMjguMTE3LjIxMS4xNTA6ODgwMi9zdGFibGUvaHViL2FwaS91c2Vycy9hdHlhZ2kvYWN0aXZpdHkKZXhwb3J0IEpVUFlURVJIVUJfQkFTRV9VUkw9L3N0YWJsZS8KZXhwb3J0IEpVUFlURVJIVUJfU0VSVklDRV9QUkVGSVg9L3N0YWJsZS91c2VyL2F0eWFnaS8KZXhwb3J0IEpVUFlURVJIVUJfU0VSVklDRV9VUkw9aHR0cDovLzEyNy4wLjAuMTowL3N0YWJsZS91c2VyL2F0eWFnaS8KZXhwb3J0IEpVUFlURVJIVUJfUk9PVF9ESVI9L2dsYWRlCmV4cG9ydCBKVVBZVEVSSFVCX0RFRkFVTFRfVVJMPS9sYWIvdHJlZS91L2hvbWUvYXR5YWdpCg==
+CONDA_PYTHON_EXE=/glade/u/apps/jupyterhub/jh-23.11/bin/python
+JPY_API_TOKEN=55cad4eadda145a6b22db199c8ec4ea2
+JUPYTERHUB_ACTIVITY_URL=http://128.117.211.150:8802/stable/hub/api/users/atyagi/activity
+JUPYTERHUB_ADMIN_ACCESS=1
+JUPYTERHUB_API_TOKEN=55cad4eadda145a6b22db199c8ec4ea2
+JUPYTERHUB_API_URL=http://128.117.211.150:8802/stable/hub/api
+JUPYTERHUB_BASE_URL=/stable/
+JUPYTERHUB_CLIENT_ID=jupyterhub-user-atyagi
+JUPYTERHUB_DEFAULT_URL=/lab/tree/u/home/atyagi
+JUPYTERHUB_HOST=
+JUPYTERHUB_OAUTH_ACCESS_SCOPES=["access:servers!server=atyagi/", "access:servers!user=atyagi"]
+JUPYTERHUB_OAUTH_CALLBACK_URL=/stable/user/atyagi/oauth_callback
+JUPYTERHUB_OAUTH_CLIENT_ALLOWED_SCOPES=[]
+JUPYTERHUB_OAUTH_SCOPES=["access:servers!server=atyagi/", "access:servers!user=atyagi"]
+JUPYTERHUB_ROOT_DIR=/glade
+JUPYTERHUB_SERVER_NAME=
+JUPYTERHUB_SERVICE_PREFIX=/stable/user/atyagi/
+JUPYTERHUB_SERVICE_URL=http://127.0.0.1:0/stable/user/atyagi/
+JUPYTERHUB_USER=atyagi
+JUPYTER_PATH=:/glade/u/apps/jupyterhub//stable/share/jupyter:/glade/u/apps/jupyterhub//csg-managed/prod
+NCAR_JUPYTERHUB=https://jupyterhub.hpc.ucar.edu
+NCAR_JUPYTERHUB_INSTANCE=stable
+NCAR_JUPYTERHUB_PREFIX=/glade/u/apps/jupyterhub/
+PATH=/glade/u/apps/jupyterhub/jh-23.11/condabin:/glade/u/apps/derecho/24.12/spack/opt/spack/netcdf/4.9.2/oneapi/2024.2.1/uao5/bin:/glade/u/apps/derecho/24.12/spack/opt/spack/hdf5/1.12.3/oneapi/2024.2.1/peu3/bin:/glade/u/apps/casper/24.12/spack/opt/spack/cuda/12.3.2/gcc/12.4.0/jw45/bin:/glade/u/apps/derecho/24.12/spack/opt/spack/ncarcompilers/1.0.0/oneapi/2024.2.1/3aiv/bin/mpi:/opt/cray/pe/pals/1.2.12/bin:/opt/cray/libfabric/1.15.2.0/bin:/opt/cray/pe/mpich/8.1.29/ofi/intel/2022.1/bin:/opt/cray/pe/mpich/8.1.29/bin:/glade/u/apps/derecho/24.12/spack/opt/spack/ncarcompilers/1.0.0/oneapi/2024.2.1/3aiv/bin:/glade/u/apps/casper/24.12/spack/opt/spack/intel-oneapi-compilers/2024.2.1/gcc/12.4.0/iq3b/compiler/2024.2/bin:/opt/cray/pe/craype/2.7.31/bin:/glade/u/apps/casper/24.12/spack/opt/spack/gcc/12.4.0/5b5c/bin:/glade/u/apps/derecho/24.12/opt/utils/bin:/opt/clmgr/sbin:/opt/clmgr/bin:/opt/sgi/sbin:/opt/sgi/bin:/glade/u/home/atyagi/.local/bin:/opt/c3/bin:/usr/lib/mit/bin:/opt/pbs/bin:/glade/u/apps/derecho/24.12/opt/view/bin:/usr/local/bin:/usr/bin:/sbin:/bin:/opt/cray/pe/bin
+PYTHONSTARTUP=/etc/pythonstart
+NCAR_ROOT_CUDA=/glade/u/apps/casper/24.12/spack/opt/spack/cuda/12.3.2/gcc/12.4.0/jw45
+NCAR_GLOBUS_GDRIVE=397f7166-9af5-402f-abfc-c3b184d609ba
+NCAR_MODULEROOT_USER=/glade/work/atyagi/spack-downstreams/derecho/modules/24.12
+NCAR_GLOBUS_QUASAR=58bc6c98-8bba-11e9-b808-0a37f382de32
+NCAR_SPACK_HASH_HDF5=peu3jmrt3cdpqdusy53xovxk4u2o3ga7
+NCAR_ID_COMPILER=intel-2024.2.1
+NCAR_LIBS_CRAYGTL=-lcuda -lcudart -lstdc++
+NCAR_RESOURCE=derecho
+NCAR_JUPYTERHUB_INSTANCE=stable
+NCAR_SPACK_HASH_LIBFABRIC=ipgc6tkpycnbvf6drgjglqdf237jrxdy
+NCAR_HOST=derecho
+NCAR_GLOBUS_CAMPAIGN=6b5ab960-7bbf-11e8-9450-0a6d4e044368
+NCAR_ENV_CONFIG=/glade/u/apps/derecho/24.12/config
+NCAR_INC_LIBFABRIC=/opt/cray/libfabric/1.15.2.0/include
+NCAR_SPACK_HASH_NCARCOMPILERS=3aiv6winjxzcur3obqvg7j7xteh6b2b6
+NCAR_BUILD_ENV_COMPILER=derecho-intel-2024.2.1
+NCAR_BUILD_ENV=derecho-oneapi-2024.2.1-cray-mpich-8.1.29
+NCAR_ROOT_INTEL=/glade/u/apps/casper/24.12/spack/opt/spack/intel-oneapi-compilers/2024.2.1/gcc/12.4.0/iq3b
+NCAR_ROOT_MPI=/opt/cray/pe/mpich/8.1.29/ofi/intel/2022.1
+NCAR_ROOT_CRAY_MPICH=/opt/cray/pe/mpich/8.1.29/ofi/intel/2022.1
+NCAR_ENV_HASH=793415130c8a9ba92741441fbc73e8a8280a1489
+NCAR_OS=suse
+NCAR_VARS_MODULEROOT=NCAR_MODULEROOT_USER
+NCAR_JUPYTERHUB=https://jupyterhub.hpc.ucar.edu
+NCAR_DEFAULT_MANPATH=/usr/local/share/man:/usr/share/man
+NCAR_PBS_JOBINIT=2001823.desched1
+NCAR_GLOBUS_STRATUS=b9cf5e6c-9245-11eb-b7a4-f57b2d55370d
+NCAR_LDFLAGS_0_COMMON64=/glade/u/apps/derecho/24.12/opt/view/lib64
+NCAR_DEFAULT_PATH=/usr/local/bin:/usr/bin:/sbin:/bin
+NCAR_LDFLAGS_NETCDF=/glade/u/apps/derecho/24.12/spack/opt/spack/netcdf/4.9.2/oneapi/2024.2.1/uao5/lib
+NCAR_INC_NETCDF=/glade/u/apps/derecho/24.12/spack/opt/spack/netcdf/4.9.2/oneapi/2024.2.1/uao5/include
+NCAR_SPACK_HASH_CUDA=t576ditqtplwayvx45ehfrefgga7fpc4
+NCAR_ROOT_COMPILER=/glade/u/apps/casper/24.12/spack/opt/spack/intel-oneapi-compilers/2024.2.1/gcc/12.4.0/iq3b
+NCAR_ROOT_LIBFABRIC=/opt/cray/libfabric/1.15.2.0
+NCAR_ROOT_NETCDF=/glade/u/apps/derecho/24.12/spack/opt/spack/netcdf/4.9.2/oneapi/2024.2.1/uao5
+NCAR_ENV_SPACK=/glade/u/apps/derecho/24.12/spack
+NCAR_LDFLAGS_0_COMMON=/glade/u/apps/derecho/24.12/opt/view/lib
+NCAR_LDFLAGS_CUDA64=/glade/u/apps/casper/24.12/spack/opt/spack/cuda/12.3.2/gcc/12.4.0/jw45/lib64
+NCAR_ENV_VERSION=24.12
+NCAR_ENV_REGISTRY=/glade/u/apps/derecho/24.12/registry
+NCAR_LDFLAGS_NETCDF64=/glade/u/apps/derecho/24.12/spack/opt/spack/netcdf/4.9.2/oneapi/2024.2.1/uao5/lib64
+NCAR_GLOBUS_DSS=dd1ee92a-6d04-11e5-ba46-22000b92c6ec
+NCAR_GLOBUS_AWS=3a1f3e98-1a93-11e9-9f9f-0a06afd4a22e
+NCAR_INC_HDF5=/glade/u/apps/derecho/24.12/spack/opt/spack/hdf5/1.12.3/oneapi/2024.2.1/peu3/include
+NCAR_LDFLAGS_LIBFABRIC64=/opt/cray/libfabric/1.15.2.0/lib64
+NCAR_ROOT_NCARCOMPILERS=/glade/u/apps/derecho/24.12/spack/opt/spack/ncarcompilers/1.0.0/oneapi/2024.2.1/3aiv
+NCAR_ID_MPI=cray-mpich-8.1.29
+NCAR_GLOBUS_GLADE=d33b3614-6d04-11e5-ba46-22000b92c6ec
+NCAR_DEFAULT_INFOPATH=/usr/local/share/info:/usr/share/info
+NCAR_INC_0_COMMON=/glade/u/apps/derecho/24.12/opt/view/include
+NCAR_JUPYTERHUB_PREFIX=/glade/u/apps/jupyterhub/
+NCAR_SPACK_HASH_NETCDF=uao5mgjfphdbl2x2ofke6bd3f2pme6bu
+NCAR_SPACK_HASH_INTEL=ribzzel7zvgin7ey4kmgy4dnzrhaal4q
+NCAR_EXCLUDE_ASNEEDED=1
+NCAR_ROOT_HDF5=/glade/u/apps/derecho/24.12/spack/opt/spack/hdf5/1.12.3/oneapi/2024.2.1/peu3
+NCAR_LDFLAGS_HDF5=/glade/u/apps/derecho/24.12/spack/opt/spack/hdf5/1.12.3/oneapi/2024.2.1/peu3/lib
+NCAR_WRAPPER_MPI_PATH=/glade/u/apps/derecho/24.12/spack/opt/spack/ncarcompilers/1.0.0/oneapi/2024.2.1/3aiv/bin/mpi
+NCAR_BUILD_ENV_MPI=derecho-oneapi-2024.2.1-cray-mpich-8.1.29
+NCAR_INC_CUDA=/glade/u/apps/casper/24.12/spack/opt/spack/cuda/12.3.2/gcc/12.4.0/jw45/include
+JUPYTERHUB_OAUTH_CLIENT_ALLOWED_SCOPES=[]
+JUPYTERHUB_CLIENT_ID=jupyterhub-user-atyagi
+JUPYTERHUB_ADMIN_ACCESS=1
+JUPYTERHUB_OAUTH_ACCESS_SCOPES=["access:servers!server=atyagi/", "access:servers!user=atyagi"]
+JUPYTER_RUNTIME_DIR=/glade/u/home/atyagi/.jupyter_rt_default
+JUPYTERHUB_ACTIVITY_URL=http://128.117.211.150:8802/stable/hub/api/users/atyagi/activity
+JUPYTERHUB_SERVICE_URL=http://127.0.0.1:0/stable/user/atyagi/
+JUPYTERHUB_BASE_URL=/stable/
+JUPYTER_PATH=:/glade/u/apps/jupyterhub//stable/share/jupyter:/glade/u/apps/jupyterhub//csg-managed/prod
+JUPYTERHUB_USER=atyagi
+JUPYTERHUB_ROOT_DIR=/glade
+JUPYTERHUB_OAUTH_SCOPES=["access:servers!server=atyagi/", "access:servers!user=atyagi"]
+JUPYTERHUB_SERVICE_PREFIX=/stable/user/atyagi/
+JUPYTERHUB_SERVER_NAME=
+JUPYTERHUB_DEFAULT_URL=/lab/tree/u/home/atyagi
+JUPYTERHUB_API_URL=http://128.117.211.150:8802/stable/hub/api
+JUPYTERHUB_HOST=
+JUPYTERLAB_WORKSPACES_DIR=/glade/u/home/atyagi/.jupyter_ws_default
+JUPYTERHUB_OAUTH_CALLBACK_URL=/stable/user/atyagi/oauth_callback
+JUPYTERHUB_API_TOKEN=55cad4eadda145a6b22db199c8ec4ea2
+[I 2025-07-20 16:16:20.153 SingleUserLabApp mixins:547] Starting jupyterhub single-user server version 4.0.2
+[I 2025-07-20 16:16:20.154 SingleUserLabApp mixins:561] Extending jupyterlab.labhubapp.SingleUserLabApp from jupyterlab 4.0.8
+[I 2025-07-20 16:16:20.154 SingleUserLabApp mixins:561] Extending jupyter_server.serverapp.ServerApp from jupyter_server 2.9.1
+[I 2025-07-20 16:16:23.908 SingleUserLabApp utils:79] Package dask_labextension took 3.0895s to import
+[W 2025-07-20 16:16:23.908 SingleUserLabApp utils:92] A `_jupyter_server_extension_points` function was not found in dask_labextension. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2025-07-20 16:16:24.187 SingleUserLabApp utils:79] Package jupyter_lsp took 0.2788s to import
+[W 2025-07-20 16:16:24.187 SingleUserLabApp utils:92] A `_jupyter_server_extension_points` function was not found in jupyter_lsp. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2025-07-20 16:16:24.208 SingleUserLabApp utils:79] Package jupyter_resource_usage took 0.0210s to import
+[I 2025-07-20 16:16:24.214 SingleUserLabApp utils:79] Package jupyter_server_mathjax took 0.0051s to import
+[I 2025-07-20 16:16:24.214 SingleUserLabApp utils:79] Package jupyter_server_proxy took 0.0000s to import
+[I 2025-07-20 16:16:24.244 SingleUserLabApp utils:79] Package jupyter_server_terminals took 0.0298s to import
+[I 2025-07-20 16:16:24.244 SingleUserLabApp utils:79] Package jupyterlab took 0.0000s to import
+[I 2025-07-20 16:16:24.252 SingleUserLabApp utils:79] Package jupyterlab_code_formatter took 0.0077s to import
+[I 2025-07-20 16:16:24.341 SingleUserLabApp utils:79] Package jupyterlab_git took 0.0881s to import
+[I 2025-07-20 16:16:24.351 SingleUserLabApp utils:79] Package jupyterlmod took 0.0102s to import
+[I 2025-07-20 16:16:25.275 SingleUserLabApp utils:79] Package jupytext took 0.9241s to import
+[I 2025-07-20 16:16:25.276 SingleUserLabApp utils:79] Package nbdime took 0.0000s to import
+[I 2025-07-20 16:16:25.283 SingleUserLabApp utils:79] Package nbgitpuller took 0.0072s to import
+[I 2025-07-20 16:16:25.284 SingleUserLabApp utils:79] Package notebook took 0.0000s to import
+[I 2025-07-20 16:16:25.493 SingleUserLabApp utils:79] Package notebook_shim took 0.0000s to import
+[W 2025-07-20 16:16:25.493 SingleUserLabApp utils:92] A `_jupyter_server_extension_points` function was not found in notebook_shim. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2025-07-20 16:16:30.264 SingleUserLabApp utils:79] Package panel.io.jupyter_server_extension took 4.7688s to import
+[I 2025-07-20 16:16:30.264 SingleUserLabApp manager:344] dask_labextension | extension was successfully linked.
+[I 2025-07-20 16:16:30.264 SingleUserLabApp manager:344] jupyter_lsp | extension was successfully linked.
+[I 2025-07-20 16:16:30.264 SingleUserLabApp manager:344] jupyter_resource_usage | extension was successfully linked.
+[W 2025-07-20 16:16:30.266 MathJaxExtension] Config option `kernel_spec_manager_class` not recognized by `MathJaxExtension`.
+[W 2025-07-20 16:16:30.267 MathJaxExtension] Config option `kernel_spec_manager_class` not recognized by `MathJaxExtension`.
+[W 2025-07-20 16:16:30.268 MathJaxExtension] Config option `kernel_spec_manager_class` not recognized by `MathJaxExtension`.
+[I 2025-07-20 16:16:30.269 SingleUserLabApp manager:344] jupyter_server_mathjax | extension was successfully linked.
+[I 2025-07-20 16:16:30.269 SingleUserLabApp manager:344] jupyter_server_proxy | extension was successfully linked.
+[W 2025-07-20 16:16:30.270 TerminalsExtensionApp] Config option `kernel_spec_manager_class` not recognized by `TerminalsExtensionApp`.  Did you mean `terminal_manager_class`?
+[W 2025-07-20 16:16:30.271 TerminalsExtensionApp] Config option `kernel_spec_manager_class` not recognized by `TerminalsExtensionApp`.  Did you mean `terminal_manager_class`?
+[W 2025-07-20 16:16:30.273 TerminalsExtensionApp] Config option `kernel_spec_manager_class` not recognized by `TerminalsExtensionApp`.  Did you mean `terminal_manager_class`?
+[I 2025-07-20 16:16:30.273 SingleUserLabApp manager:344] jupyter_server_terminals | extension was successfully linked.
+[W 2025-07-20 16:16:30.275 LabApp] Config option `kernel_spec_manager_class` not recognized by `LabApp`.
+[W 2025-07-20 16:16:30.276 LabApp] Config option `kernel_spec_manager_class` not recognized by `LabApp`.
+[W 2025-07-20 16:16:30.279 LabApp] Config option `kernel_spec_manager_class` not recognized by `LabApp`.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] jupyterlab | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] jupyterlab_code_formatter | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] jupyterlab_git | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] jupyterlmod | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] jupytext | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] nbdime | extension was successfully linked.
+[I 2025-07-20 16:16:30.279 SingleUserLabApp manager:344] nbgitpuller | extension was successfully linked.
+[W 2025-07-20 16:16:30.281 JupyterNotebookApp] Config option `kernel_spec_manager_class` not recognized by `JupyterNotebookApp`.
+[W 2025-07-20 16:16:30.282 JupyterNotebookApp] Config option `kernel_spec_manager_class` not recognized by `JupyterNotebookApp`.
+[W 2025-07-20 16:16:30.284 JupyterNotebookApp] Config option `kernel_spec_manager_class` not recognized by `JupyterNotebookApp`.
+[I 2025-07-20 16:16:30.284 SingleUserLabApp manager:344] notebook | extension was successfully linked.
+[I 2025-07-20 16:16:34.370 SingleUserLabApp manager:344] notebook_shim | extension was successfully linked.
+[I 2025-07-20 16:16:34.370 SingleUserLabApp manager:344] panel.io.jupyter_server_extension | extension was successfully linked.
+[I 2025-07-20 16:16:36.933 SingleUserLabApp manager:91] [nb_conda_kernels] enabled, 1 kernels found
+[W 2025-07-20 16:16:36.934 SingleUserLabApp serverapp:1955] Customizing authentication via ServerApp.login_handler_class=<class 'jupyterhub.singleuser.mixins.make_singleuser_app.<locals>.JupyterHubLoginHandler'> is deprecated in Jupyter Server 2.0. Use ServerApp.identity_provider_class. Falling back on legacy authentication.
+[I 2025-07-20 16:16:36.989 SingleUserLabApp manager:364] notebook_shim | extension was successfully loaded.
+[I 2025-07-20 16:16:36.990 SingleUserLabApp manager:364] dask_labextension | extension was successfully loaded.
+[I 2025-07-20 16:16:36.992 SingleUserLabApp manager:364] jupyter_lsp | extension was successfully loaded.
+[I 2025-07-20 16:16:36.992 SingleUserLabApp manager:364] jupyter_resource_usage | extension was successfully loaded.
+[I 2025-07-20 16:16:36.993 SingleUserLabApp manager:364] jupyter_server_mathjax | extension was successfully loaded.
+[I 2025-07-20 16:16:37.017 SingleUserLabApp manager:364] jupyter_server_proxy | extension was successfully loaded.
+[I 2025-07-20 16:16:37.018 SingleUserLabApp manager:364] jupyter_server_terminals | extension was successfully loaded.
+[I 2025-07-20 16:16:37.082 LabApp] JupyterLab extension loaded from /glade/u/apps/jupyterhub/jh-23.11/lib/python3.10/site-packages/jupyterlab
+[I 2025-07-20 16:16:37.082 LabApp] JupyterLab application directory is /glade/u/apps/jupyterhub/jh-23.11/share/jupyter/lab
+[I 2025-07-20 16:16:37.082 LabApp] Extension Manager is 'pypi'.
+[I 2025-07-20 16:16:37.085 SingleUserLabApp manager:364] jupyterlab | extension was successfully loaded.
+[I 2025-07-20 16:16:37.085 SingleUserLabApp __init__:23] Registered jupyterlab_code_formatter server extension
+[I 2025-07-20 16:16:37.085 SingleUserLabApp manager:364] jupyterlab_code_formatter | extension was successfully loaded.
+[I 2025-07-20 16:16:37.090 SingleUserLabApp manager:364] jupyterlab_git | extension was successfully loaded.
+[I 2025-07-20 16:16:37.090 SingleUserLabApp __init__:27] Loading lmod extension
+[I 2025-07-20 16:16:37.090 SingleUserLabApp manager:364] jupyterlmod | extension was successfully loaded.
+[W 2025-07-20 16:16:37.091 SingleUserLabApp __init__:38] [Jupytext Server Extension] Async contents managers like AsyncLargeFileManager are not supported at the moment (https://github.com/mwouts/jupytext/issues/1020). We will derive a contents manager from LargeFileManager instead.
+[I 2025-07-20 16:16:37.091 SingleUserLabApp __init__:52] [Jupytext Server Extension] Deriving a JupytextContentsManager from LargeFileManager
+[I 2025-07-20 16:16:37.091 SingleUserLabApp manager:364] jupytext | extension was successfully loaded.
+[I 2025-07-20 16:16:37.925 SingleUserLabApp manager:364] nbdime | extension was successfully loaded.
+[I 2025-07-20 16:16:37.929 SingleUserLabApp manager:364] nbgitpuller | extension was successfully loaded.
+[I 2025-07-20 16:16:37.944 SingleUserLabApp manager:364] notebook | extension was successfully loaded.
+[I 2025-07-20 16:16:37.944 SingleUserLabApp manager:364] panel.io.jupyter_server_extension | extension was successfully loaded.
+[I 2025-07-20 16:16:37.951 SingleUserLabApp mixins:635] Starting jupyterhub-singleuser server version 4.0.2
+[I 2025-07-20 16:16:37.954 SingleUserLabApp serverapp:2852] Serving notebooks from local directory: /glade
+[I 2025-07-20 16:16:37.954 SingleUserLabApp serverapp:2852] Jupyter Server 2.9.1 is running at:
+[I 2025-07-20 16:16:37.954 SingleUserLabApp serverapp:2852] http://deg0051:43965/stable/user/atyagi/lab/tree/u/home/atyagi?token=e9e478d8a8b14118d39fa5b3da2731d88f8e7fb08a11bcb5
+[I 2025-07-20 16:16:37.954 SingleUserLabApp serverapp:2852]     http://127.0.0.1:43965/stable/user/atyagi/lab/tree/u/home/atyagi?token=e9e478d8a8b14118d39fa5b3da2731d88f8e7fb08a11bcb5
+[I 2025-07-20 16:16:37.954 SingleUserLabApp serverapp:2853] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2025-07-20 16:16:37.983 SingleUserLabApp serverapp:2915] 
+    
+    To access the server, open this file in a browser:
+        file:///glade/u/home/atyagi/.jupyter_rt_default/jpserver-47210-open.html
+    Or copy and paste one of these URLs:
+        http://deg0051:43965/stable/user/atyagi/lab/tree/u/home/atyagi?token=e9e478d8a8b14118d39fa5b3da2731d88f8e7fb08a11bcb5
+        http://127.0.0.1:43965/stable/user/atyagi/lab/tree/u/home/atyagi?token=e9e478d8a8b14118d39fa5b3da2731d88f8e7fb08a11bcb5
+[I 2025-07-20 16:16:37.984 SingleUserLabApp mixins:529] Updating Hub with activity every 300 seconds
+[I 2025-07-20 16:16:40.556 SingleUserLabApp manager:299] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyright, python-language-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[W 2025-07-20 16:16:57.827 LabApp] The extension "nbdime-jupyterlab" is outdated.
+    
+[I 2025-07-20 16:16:57.827 LabApp] Build is up to date
+[I 2025-07-20 16:26:28.750 SingleUserLabApp kernelmanager:244] Kernel started: ef09acfb-5bcc-4513-9373-71f866ad5dd5
+[I 2025-07-20 16:26:29.792 SingleUserLabApp websocket:73] Connecting to kernel ef09acfb-5bcc-4513-9373-71f866ad5dd5.
+[I 2025-07-20 16:42:08.327 SingleUserLabApp websocket:73] Connecting to kernel ef09acfb-5bcc-4513-9373-71f866ad5dd5.
+[C 2025-07-20 18:17:15.568 SingleUserLabApp serverapp:2295] received signal 15, stopping
+[I 2025-07-20 18:17:15.890 SingleUserLabApp serverapp:2635] Shutting down 16 extensions
+[I 2025-07-20 18:17:15.890 SingleUserLabApp serverapp:2624] Shutting down 1 kernel
+[I 2025-07-20 18:17:15.890 SingleUserLabApp multikernelmanager:306] Kernel shutdown: ef09acfb-5bcc-4513-9373-71f866ad5dd5
+Caught SIGTERM ... cleaning
+Attempting to clean: /glade/u/home/atyagi/.jupyter_rt_default
+Attempting to clean: /glade/u/home/atyagi/.jupyter_ws_default
+Finished cleaning

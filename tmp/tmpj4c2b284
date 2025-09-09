@@ -1,0 +1,69 @@
+{
+  "packages": {
+    "__archspec": {
+      "base_url": "https://conda.anaconda.org/@",
+      "build": "zen3",
+      "build_number": 0,
+      "build_string": "zen3",
+      "channel": "@",
+      "constrains": [],
+      "depends": [],
+      "dist_name": "__archspec-1-zen3",
+      "name": "__archspec",
+      "platform": "linux-64",
+      "version": "1"
+    },
+    "__conda": {
+      "base_url": "https://conda.anaconda.org/@",
+      "build": "0",
+      "build_number": 0,
+      "build_string": "0",
+      "channel": "@",
+      "constrains": [],
+      "depends": [],
+      "dist_name": "__conda-24.5.0-0",
+      "name": "__conda",
+      "platform": "linux-64",
+      "version": "24.5.0"
+    },
+    "__glibc": {
+      "base_url": "https://conda.anaconda.org/@",
+      "build": "0",
+      "build_number": 0,
+      "build_string": "0",
+      "channel": "@",
+      "constrains": [],
+      "depends": [],
+      "dist_name": "__glibc-2.31-0",
+      "name": "__glibc",
+      "platform": "linux-64",
+      "version": "2.31"
+    },
+    "__linux": {
+      "base_url": "https://conda.anaconda.org/@",
+      "build": "0",
+      "build_number": 0,
+      "build_string": "0",
+      "channel": "@",
+      "constrains": [],
+      "depends": [],
+      "dist_name": "__linux-5.14.21-0",
+      "name": "__linux",
+      "platform": "linux-64",
+      "version": "5.14.21"
+    },
+    "__unix": {
+      "base_url": "https://conda.anaconda.org/@",
+      "build": "0",
+      "build_number": 0,
+      "build_string": "0",
+      "channel": "@",
+      "constrains": [],
+      "depends": [],
+      "dist_name": "__unix-0-0",
+      "name": "__unix",
+      "platform": "linux-64",
+      "version": "0"
+    }
+  }
+}

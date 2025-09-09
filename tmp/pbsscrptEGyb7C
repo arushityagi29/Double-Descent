@@ -1,0 +1,5 @@
+# job.slurm  (rename to .pbs if you like)
+#!/bin/bash
+#PBS -N ERA5_DDPM
+#PBS -A UCSC0009
+#PBS -q main
